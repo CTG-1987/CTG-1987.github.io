@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Choose a network of the Alliance of Reformed Churches to browse its sermon archive.">
+<title>Alliance of Reformed Churches — Sermon Archives</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#6b4a2b;--link:#6a3f18}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+header.site{background:linear-gradient(135deg,#3d2f3f,#6b4a2b 60%,#9a6a3a);color:#fff8ee;padding:32px 20px 28px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header.site .wrap{padding:0}
+h1{margin:0 0 8px;font-size:1.7rem;line-height:1.25}
+header p{margin:0;color:#f6ecdf;font-size:1.02rem}
+main{padding:22px 0 40px}
+h2{font-size:1.15rem;margin:26px 0 10px}
+ul.nets{list-style:none;margin:0;padding:0}
+ul.nets li{margin:0 0 12px}
+a.net{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-height:56px;text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+a.net:active,a.net:hover{border-color:var(--accent)}
+a.net .name{display:block;font-weight:650;font-size:1.12rem;color:var(--link)}
+a.net .meta,li.soon .meta{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
+a.net .go{float:right;color:var(--link);font-weight:600;margin-left:10px}
+li.soon{background:#f1ece5;border:1px dashed #d3c7b8;border-radius:12px;padding:14px 18px;color:var(--muted)}
+li.soon .name{display:block;font-weight:600;font-size:1.05rem;color:#5d554c}
+footer{color:var(--muted);font-size:.88rem;padding:0 0 36px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <h1>Alliance of Reformed Churches</h1>
+    <p>Sermon archives by network. Choose a network to browse its sermons.</p>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Networks with a sermon archive</h2>
+  <ul class="nets">
+    <li><a class="net" href="https://ctg-1987.github.io/harvest-sermons/"><span class="go" aria-hidden="true">&rarr;</span><span class="name">Harvest Network</span><span class="meta">26 churches in the Alliance directory</span></a></li>
+    <li><a class="net" href="https://ctg-1987.github.io/catalyst-sermons/"><span class="go" aria-hidden="true">&rarr;</span><span class="name">Michigan Catalyst Network</span><span class="meta">23 churches in the Alliance directory</span></a></li>
+    <li><a class="net" href="https://ctg-1987.github.io/horizon-sermons/"><span class="go" aria-hidden="true">&rarr;</span><span class="name">Horizon Network</span><span class="meta">7 churches in the Alliance directory</span></a></li>
+    <li><a class="net" href="https://ctg-1987.github.io/pacific-northwest-sermons/"><span class="go" aria-hidden="true">&rarr;</span><span class="name">Pacific Northwest Network</span><span class="meta">9 churches in the Alliance directory</span></a></li>
+  </ul>
+
+  <h2>Networks without a sermon archive yet</h2>
+  <ul class="nets">
+    <li class="soon"><span class="name">Midwest Network</span><span class="meta">75 churches &middot; no sermon site yet</span></li>
+    <li class="soon"><span class="name">Upper Mississippi Valley Network</span><span class="meta">24 churches &middot; no sermon site yet</span></li>
+    <li class="soon"><span class="name">Light for the Nations</span><span class="meta">16 churches &middot; no sermon site yet</span></li>
+    <li class="soon"><span class="name">Grow Network</span><span class="meta">13 churches &middot; no sermon site yet</span></li>
+  </ul>
+
+  <h2>Not listed in a network</h2>
+  <ul class="nets">
+    <li class="soon"><span class="name">Iglesia Cristiana Esperanza Viva</span><span class="meta">1 church in the Alliance directory with no network listed &middot; no sermon site yet</span></li>
+  </ul>
+</main>
+<footer class="wrap">Church counts are from the Alliance of Reformed Churches church directory.</footer>
+</body>
+</html>
