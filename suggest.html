@@ -24,7 +24,7 @@ main p{margin:.6em 0}
 .addr{display:block;box-sizing:border-box;width:100%;padding:14px;margin:14px 0 10px;border:2px solid var(--accent);border-radius:12px;background:var(--card);font:600 1.05rem/1.4 ui-monospace,Menlo,Consolas,monospace;word-break:break-all;-webkit-user-select:all;user-select:all}
 button{display:block;width:100%;box-sizing:border-box;min-height:56px;border:0;border-radius:12px;font:700 1.1rem system-ui,-apple-system,sans-serif;color:#fff;background:#2b4a7a;cursor:pointer}
 #msg{min-height:1.5em;font-weight:600}
-a{color:var(--link)}
+a{color:var(--link)}footer.wrap{color:var(--muted);font-size:.88rem;padding:0 0 36px}
 </style>
 </head>
 <body>
@@ -43,6 +43,7 @@ a{color:var(--link)}
 <p>In your email, describe the feature and how you would use it.</p>
 <p><a href="./">← Back to the Alliance sermon archives</a></p>
 </main>
+<footer class="wrap"><p><a href="correction.html" rel="nofollow">Send a correction</a> · <a href="suggest.html" rel="nofollow">Suggest a feature</a> · <a href="remove.html" rel="nofollow">Request removal</a></p></footer>
 <script>(function(){var A="reefpenguin45+corrections@mail.grokbot.com";var btn=document.getElementById('copy'),msg=document.getElementById('msg');function sel(){try{var r=document.createRange();r.selectNodeContents(document.getElementById('addr'));var s=getSelection();s.removeAllRanges();s.addRange(r);return document.execCommand('copy')}catch(e){return false}}function done(ok){msg.textContent=ok?'Copied.':'The address is selected; copy it with your browser or keyboard.'}btn.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(A).then(function(){done(true)},function(){done(sel())})}else{done(sel())}};})();</script>
 </body>
 </html>
