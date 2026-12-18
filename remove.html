@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<title>Request removal — Alliance of Reformed Churches Sermon Archives</title>
+<title>Request removal — Reformed Sermon Archive</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <style>
@@ -31,7 +31,7 @@ a{color:var(--link)}footer.wrap{color:var(--muted);font-size:.88rem;padding:0 0 
 <header class="site">
   <div class="wrap">
     <h1>Request removal</h1>
-    <p>Alliance of Reformed Churches sermon archives</p>
+    <p>Reformed Sermon Archive</p>
   </div>
 </header>
 <main class="wrap">
@@ -42,7 +42,7 @@ a{color:var(--link)}footer.wrap{color:var(--muted);font-size:.88rem;padding:0 0 
 <p id="msg" role="status"></p>
 <p class="subj">Please put <b>Removal request</b> in the subject line.</p>
 <p>In your email, please name the church, pastor, sermon, or transcript you would like removed, and include the page’s web address if you can.</p>
-<p><a href="./">← Back to the Alliance sermon archives</a></p>
+<p><a href="./">← Back to the Reformed Sermon Archive</a></p>
 </main>
 <footer class="wrap"><p><a href="correction.html" rel="nofollow">Send a correction</a> · <a href="suggest.html" rel="nofollow">Suggest a feature</a> · <a href="remove.html" rel="nofollow">Request removal</a></p></footer>
 <script>(function(){var A="removal@reformedsermonarchive.org";var q=new URLSearchParams(location.search),ctx=document.getElementById('ctx'),any=false;[['church','Church'],['title','Sermon'],['date','Date'],['rec','Record']].forEach(function(f){var v=(q.get(f[0])||'').slice(0,300);if(!v)return;any=true;var d=document.createElement('div'),b=document.createElement('b');b.textContent=f[1]+': ';d.appendChild(b);d.appendChild(document.createTextNode(v));ctx.appendChild(d)});if(any){var h=document.createElement('div');h.innerHTML='<b>This request is about:</b>';ctx.insertBefore(h,ctx.firstChild);ctx.hidden=false}var btn=document.getElementById('copy'),msg=document.getElementById('msg');function sel(){try{var r=document.createRange();r.selectNodeContents(document.getElementById('addr'));var s=getSelection();s.removeAllRanges();s.addRange(r);return document.execCommand('copy')}catch(e){return false}}function done(ok){msg.textContent=ok?'Copied.':'The address is selected; copy it with your browser or keyboard.'}btn.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(A).then(function(){done(true)},function(){done(sel())})}else{done(sel())}};})();</script>
